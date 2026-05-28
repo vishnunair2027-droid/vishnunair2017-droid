@@ -27,5 +27,5 @@ Corporate finance and strategy professional building AI workflows, financial mod
 - GitHub
 
 ## Connect
-- [LinkedIn](PASTE_YOUR_LINKEDIN_LINK_HERE)# vishnunair2017-droid
+- [LinkedIn](https://www.linkedin.com/in/vishnu-srikumar-nair/)# vishnunair2017-droid
 About me
